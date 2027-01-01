@@ -43,6 +43,10 @@ insta config install-mcp --agent claude-code
 
 Valid agents: `claude-code`, `cursor`, `codex`, `opencode`, `copilot`, `factory-droid`. `--mcp-token` applies to `claude-code` only; the config-file agents authenticate with OAuth.
 
+## Automatio
+
+[Automatio](https://automatio.ai) runs in the browser, so there is no config file to write. Open **Integrations > MCP**, choose **Add by URL**, and enter the name `insta-cloud` and the URL `https://mcp.instacloud.com/mcp`. Pick **Sign in with the provider (OAuth)**, choose **Save and continue**, sign in to InstaCloud, then choose which of its tools your chats may use. Include `insta_whoami` if you want to run the check below.
+
 ## Verify
 
 ```bash
